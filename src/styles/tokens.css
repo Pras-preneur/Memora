@@ -1,0 +1,92 @@
+/* ==========================================================================
+   MEMORA Crystal Coral Design System Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Luxury Dark Surfaces */
+  --color-bg: #08090d;
+  --color-surface: #11131a;
+  --color-surface-elevated: #171a24;
+  --color-glass: rgba(17, 19, 26, 0.64);
+  --color-glass-strong: rgba(12, 14, 20, 0.86);
+  --color-glass-pill: rgba(17, 19, 26, 0.74);
+
+  /* Editorial Text Hierarchy */
+  --color-text: #f4f0ed;
+  --color-text-muted: #a6a6b0;
+  --color-text-dim: #747684;
+
+  /* Restrained Crystal & Coral Accents */
+  --color-crystal: #a9ddf2;
+  --color-ice: #a9ddf2;
+  --color-coral: #ff8f91;
+  --color-rose: #e8b6ca;
+  --color-lavender: #b8a5e8;
+  --color-green: #7ed9a0;
+  --color-amber: #ff8f91;
+  --color-red: #e07a82;
+
+  /* Fine Translucent Borders & Inner Highlights */
+  --color-border: rgba(244, 240, 237, 0.09);
+  --color-border-strong: rgba(244, 240, 237, 0.17);
+  --color-border-crystal: rgba(169, 221, 242, 0.38);
+  --color-border-ice: rgba(169, 221, 242, 0.38);
+  --color-border-coral: rgba(255, 143, 145, 0.42);
+  --color-inner-highlight: inset 0 1px 0 rgba(244, 240, 237, 0.11);
+  --color-focus: #a9ddf2;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Responsive Editorial Type Scale */
+  --text-display: clamp(3rem, 2rem + 4.4vw, 6rem);
+  --text-h1: clamp(2.25rem, 1.55rem + 2.8vw, 4rem);
+  --text-h2: clamp(1.65rem, 1.3rem + 1.5vw, 2.55rem);
+  --text-h3: clamp(1.25rem, 1.1rem + 0.55vw, 1.6rem);
+  --text-body-lg: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --text-body: 0.96875rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Strict 8pt Spacing Grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 40px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 80px;
+  --space-10: 96px;
+  --space-12: 128px;
+
+  /* Radii Hierarchy */
+  --radius-xs: 6px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 9999px;
+
+  /* Layered Drop Shadow System */
+  --shadow-sm: 0 8px 24px rgba(3, 4, 8, 0.42);
+  --shadow-md: 0 18px 44px rgba(3, 4, 8, 0.56);
+  --shadow-lg: 0 28px 80px rgba(3, 4, 8, 0.72);
+  --shadow-coral: 0 16px 38px rgba(255, 143, 145, 0.16);
+  --shadow-crystal: 0 16px 38px rgba(169, 221, 242, 0.14);
+
+  /* Layout */
+  --container-max: 1360px;
+  --container-prose: 66ch;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --nav-height: 76px;
+
+  /* Z-Index */
+  --z-base: 0;
+  --z-raised: 10;
+  --z-sticky: 30;
+  --z-overlay: 40;
+  --z-toast: 60;
+}

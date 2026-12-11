@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MEMORA — Visualize. Allocate. Understand.</title>
+    <meta
+      name="description"
+      content="Explore how operating systems allocate memory through an interactive 3D First Fit crystal laboratory, computer hardware environment, floating glass simulator, and analytics."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#page-outlet">Skip to content</a>
+
+    <!-- Layer 1: Persistent Global 3D Computer Hardware Background -->
+    <div id="global-hardware-canvas" class="global-hw-canvas" aria-hidden="true"></div>
+    <!-- Layer 2: Atmospheric Readability Scrim -->
+    <div class="global-hw-scrim" aria-hidden="true"></div>
+
+    <!-- Subtle Component Hover Label -->
+    <div class="hw-hover-pill" id="hw-hover-pill" hidden aria-live="polite"></div>
+
+    <!-- Layer 4: Floating Navigation -->
+    <div id="global-navbar"></div>
+
+    <!-- Layer 3: Multi-Page Content -->
+    <main id="page-outlet" class="page-outlet" tabindex="-1"></main>
+
+    <div id="global-footer"></div>
+
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

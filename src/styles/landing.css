@@ -1,0 +1,187 @@
+/* ==========================================================================
+   PAGE 1: Cinematic Crystal Coral Hero & Floating Simulator Preview
+   ========================================================================== */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: calc(var(--nav-height) + var(--space-8));
+  padding-bottom: var(--space-10);
+  background: transparent;
+  overflow: hidden;
+}
+
+.hero-canvas-layer {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-base);
+  opacity: 0.92;
+}
+
+.hero-canvas-layer canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 62% 54% at 64% 40%, transparent 18%, rgba(8, 9, 13, 0.62) 78%),
+    linear-gradient(180deg, rgba(8, 9, 13, 0.42) 0%, transparent 25%, rgba(8, 9, 13, 0.72) 86%, rgba(8, 9, 13, 0.88) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: var(--z-raised);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 740px;
+}
+
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  background: rgba(17, 19, 26, 0.72);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--color-inner-highlight);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  color: var(--color-coral);
+}
+
+.hero-title {
+  font-size: var(--text-display);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.hero-title-subline {
+  display: block;
+  margin-top: var(--space-2);
+  font-size: clamp(1.65rem, 1.15rem + 1.8vw, 2.85rem);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--color-crystal);
+}
+
+.hero-subtitle {
+  font-size: var(--text-body-lg);
+  font-weight: 400;
+  line-height: 1.72;
+  color: var(--color-text-muted);
+  max-width: 54ch;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding-top: var(--space-1);
+}
+
+/* Floating Iridescent Glass Preview Underneath Hero */
+.hero-preview-frame {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  gap: var(--space-4);
+  align-items: center;
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(22, 24, 34, 0.68), rgba(14, 16, 22, 0.82));
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: var(--shadow-lg), var(--color-inner-highlight);
+}
+
+.hero-preview-bar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.hero-preview-strip {
+  display: flex;
+  gap: 6px;
+  height: 46px;
+  padding: 5px;
+  border-radius: var(--radius-sm);
+  background: rgba(8, 9, 13, 0.72);
+  border: 1px solid var(--color-border);
+}
+
+.preview-seg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.preview-seg.is-alloc {
+  background: rgba(126, 217, 160, 0.14);
+  border: 1px solid rgba(126, 217, 160, 0.35);
+  color: var(--color-green);
+}
+
+.preview-seg.is-hole {
+  background: rgba(169, 221, 242, 0.12);
+  border: 1px solid rgba(169, 221, 242, 0.32);
+  color: var(--color-crystal);
+}
+
+.hero-preview-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.preview-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: rgba(244, 240, 237, 0.03);
+  border: 1px solid var(--color-border);
+}
+
+.preview-stat-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-text-dim);
+}
+
+.preview-stat-val {
+  font-family: var(--font-mono);
+  font-size: var(--text-h3);
+  font-weight: 500;
+  color: var(--color-text);
+}

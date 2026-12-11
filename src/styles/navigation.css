@@ -1,0 +1,172 @@
+/* ==========================================================================
+   Global Floating Pill Navigation with Sliding Active Underline Indicator
+   ========================================================================== */
+
+.site-nav {
+  position: fixed;
+  top: var(--space-3);
+  left: 0;
+  right: 0;
+  z-index: var(--z-sticky);
+  pointer-events: none;
+  padding-inline: var(--gutter);
+}
+
+.nav-pill {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  max-width: 1260px;
+  min-height: 60px;
+  margin-inline: auto;
+  padding: 6px 8px 6px 20px;
+  border-radius: var(--radius-pill);
+  background: var(--color-glass-pill);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md), var(--color-inner-highlight);
+  transition: background-color 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.site-nav.is-scrolled .nav-pill {
+  background: var(--color-glass-strong);
+  border-color: var(--color-border-strong);
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: 0.14em;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.brand-mark:hover {
+  color: var(--color-coral);
+}
+
+.brand-cube {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 143, 145, 0.14);
+  border: 1px solid var(--color-border-coral);
+  color: var(--color-coral);
+}
+
+.nav-links {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: var(--radius-pill);
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.22s ease, background-color 0.22s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 4px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--color-crystal), var(--color-coral));
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--color-text);
+  background: rgba(244, 240, 237, 0.05);
+}
+
+.nav-link.is-active {
+  color: var(--color-text);
+  background: rgba(169, 221, 242, 0.09);
+}
+
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.mobile-drawer {
+  position: fixed;
+  inset: 84px var(--gutter) auto var(--gutter);
+  z-index: var(--z-overlay);
+  background: var(--color-glass-strong);
+  backdrop-filter: blur(22px);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-10px);
+  opacity: 0;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+}
+
+.mobile-drawer.is-open {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.mobile-drawer .nav-link {
+  width: 100%;
+  min-height: 44px;
+  font-size: var(--text-body);
+}
+
+@media (max-width: 1040px) {
+  .nav-links,
+  .nav-actions .btn-primary {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+}

@@ -1,0 +1,108 @@
+/* ==========================================================================
+   Responsive Breakpoints (Desktop / Tablet / Mobile Collapsible Panels)
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+  .simulator-workbench {
+    grid-template-columns: 270px minmax(0, 1fr);
+  }
+
+  .sim-panel-right {
+    grid-column: 1 / -1;
+    max-height: 340px;
+  }
+
+  .learn-lab-grid,
+  .fragmentation-lab,
+  .trace-grid,
+  .hero-preview-frame {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 960px) {
+  .simulator-workbench {
+    grid-template-columns: 1fr;
+  }
+
+  .sim-panel-left,
+  .sim-panel-right {
+    max-height: none;
+  }
+
+  /* Collapsible configuration & execution panels on mobile/tablet */
+  .sim-collapse-toggle {
+    display: inline-flex;
+  }
+
+  .panel-is-collapsed .sim-panel-body,
+  .panel-is-collapsed .console-stream,
+  .panel-is-collapsed .console-segments-summary {
+    display: none;
+  }
+
+  .sim-viewport-card {
+    min-height: 440px;
+  }
+
+  .span-7,
+  .span-5,
+  .span-4,
+  .span-6 {
+    grid-column: span 12;
+  }
+
+  .charts-grid,
+  .reference-grid,
+  .about-grid,
+  .quiz-shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links,
+  .nav-actions .btn-primary {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .section {
+    padding-block: var(--space-9);
+  }
+
+  .hero-preview-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .learn-readout-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .playback-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .timeline-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+
+  .trace-step-row {
+    grid-template-columns: 54px 74px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .learn-readout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-cta-row .btn {
+    width: 100%;
+  }
+}
